@@ -2,7 +2,7 @@
   "version": 1,
   "monitors": {
     "kuberay-all-issues": {
-      "last_successful_poll": "2026-12-25T02:35:01.416895698Z",
+      "last_successful_poll": "2026-12-25T09:29:04.845658391Z",
       "notified_issue_ids": [
         1164932962,
         1235786725,
